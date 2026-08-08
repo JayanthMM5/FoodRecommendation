@@ -1,0 +1,701 @@
+Recipe_ID,Ingredients
+R001,Oats;Carrot;Beans;Peas;Onion
+R002,Flattened Rice;Peanuts;Onion;Potato;Curry Leaves
+R003,Rice;Urad Dal;Lentils;Carrot;Drumstick;Tomato
+R004,Rice;Urad Dal;Potato;Onion;Oil
+R005,Rice;Moong Dal;Ghee;Black Pepper;Cashew
+R006,Whole Wheat Flour;Potato;Onion;Ghee;Spices
+R007,Whole Wheat Flour;Paneer;Onion;Ghee;Spices
+R008,Gram Flour;Onion;Tomato;Coriander;Oil
+R009,Moong Dal;Onion;Tomato;Green Chili;Oil
+R010,Rice;Coconut Milk;Carrot;Potato;Peas
+R011,Eggs;Butter;Milk;Salt;Pepper
+R012,Eggs;Onion;Tomato;Green Chili;Oil
+R013,Oats;Milk;Apple;Almonds;Honey
+R014,Banana;Milk;Yogurt;Honey;Chia Seeds
+R015,Whole Wheat Bread;Avocado;Lemon Juice;Olive Oil;Chili Flakes
+R016,Greek Yogurt;Mixed Berries;Granola;Honey
+R017,Whey Protein;Oats Flour;Milk;Egg Whites;Banana
+R018,Chia Seeds;Almond Milk;Maple Syrup;Strawberries
+R019,Apple;Banana;Papaya;Grapes;Pomegranate
+R020,Tortilla;Eggs;Chicken Sausage;Cheese;Bell Peppers
+R021,Kidney Beans;Rice;Onion;Tomato;Spices
+R022,Chickpeas;Refined Flour;Onion;Tomato;Oil
+R023,Spinach;Paneer;Whole Wheat Flour;Onion;Tomato
+R024,Yellow Lentils;Rice;Onion;Tomato;Ghee
+R025,Rice;Moong Dal;Cumin Seeds;Ghee;Onion
+R026,Okra;Whole Wheat Flour;Onion;Tomato;Oil
+R027,Potato;Cauliflower;Whole Wheat Flour;Onion;Tomato
+R028,Eggplant;Whole Wheat Flour;Onion;Tomato;Oil
+R029,Yogurt;Gram Flour;Rice;Onion;Oil
+R030,Carrot;Beans;Peas;Whole Wheat Flour;Tomato
+R031,Rice;Toor Dal;Drumstick;Carrot;Tomato
+R032,Rice;Peanuts;Lemon Juice;Turmeric;Oil
+R033,Rice;Tamarind Paste;Peanuts;Sesame Oil;Spices
+R034,Rice;Yogurt;Milk;Mustard Seeds;Curry Leaves
+R035,Rice;Toor Dal;Carrot;Beans;Ghee
+R036,Rice;Carrot;Beans;Peas;Ghee
+R037,Rice;Tomato;Onion;Garlic;Oil
+R038,Rice;Eggplant;Vangi Bath Powder;Oil;Peanuts
+R039,Rice;Cabbage;Coconut;Mustard Seeds;Oil
+R040,Rice;Mixed Vegetables;Coconut;Yogurt;Coconut Oil
+R041,Chicken;Rice;Onion;Tomato;Spices
+R042,Mutton;Rice;Onion;Tomato;Oil
+R043,Fish;Rice;Coconut;Tamarind;Spices
+R044,Eggs;Rice;Onion;Tomato;Oil
+R045,Prawns;Rice;Onion;Tomato;Coconut Oil
+R046,Chicken;Whole Wheat Flour;Yogurt;Cream;Tomato
+R047,Chicken;Refined Flour;Butter;Cream;Tomato
+R048,Mutton;Refined Flour;Yogurt;Ghee;Spices
+R049,Fish;Rice;Oil;Spices;Onion
+R050,Minced Mutton;Bread Rolls;Onion;Tomato;Oil
+R051,Cabbage;Carrot;Mushroom;Spring Onion;Vegetable Broth
+R052,Tomato;Onion;Garlic;Olive Oil;Croutons
+R053,Mushroom;Cream;Onion;Garlic;Butter
+R054,Rice;Moong Dal;Ghee;Turmeric;Cumin
+R055,Quinoa;Cucumber;Tomato;Olive Oil;Lemon
+R056,Tofu;Bell Pepper;Zucchini;Olive Oil;Herbs
+R057,Broccoli;Carrot;Bell Pepper;Soy Sauce;Sesame Oil
+R058,Zucchini;Tomato Sauce;Garlic;Olive Oil;Parmesan
+R059,Broccoli;Almonds;Onion;Garlic;Vegetable Broth
+R060,Cauliflower;Black Beans;Corn;Olive Oil;Cilantro
+R061,Whole Wheat Pasta;Tomato Sauce;Olive Oil;Garlic;Basil
+R062,Pizza Base;Mozzarella Cheese;Tomato Sauce;Olive Oil;Basil
+R063,Burger Bun;Veggie Patty;Lettuce;Tomato;Mayonnaise
+R064,Pita Bread;Falafel;Hummus;Lettuce;Cucumber
+R065,Sushi Rice;Nori;Cucumber;Avocado;Carrot
+R066,Pasta;Kidney Beans;Tomato;Carrot;Celery
+R067,Eggplant;Tomato Sauce;Mozzarella;Parmesan;Olive Oil
+R068,Tomato;Fresh Mozzarella;Basil;Olive Oil;Balsamic Vinegar
+R069,Macaroni;Cheddar Cheese;Milk;Butter;Flour
+R070,Arborio Rice;Mushroom;Parmesan;Butter;Vegetable Broth
+R071,Chicken Breast;Olive Oil;Salt;Black Pepper;Garlic Powder
+R072,Salmon Fillet;Asparagus;Olive Oil;Lemon;Garlic
+R073,Beef Steak;Potato;Butter;Milk;Garlic
+R074,Romaine Lettuce;Chicken Breast;Parmesan;Croutons;Caesar Dressing
+R075,Whole Wheat Bread;Canned Tuna;Mayonnaise;Lettuce;Tomato
+R076,Whole Wheat Tortilla;Turkey Breast;Lettuce;Tomato;Hummus
+R077,Pasta;Shrimp;Butter;Garlic;Lemon Juice
+R078,Tortilla;Chicken Breast;Bell Pepper;Onion;Cheese
+R079,Pork Ribs;BBQ Sauce;Brown Sugar;Spices;Oil
+R080,Lamb Chops;Olive Oil;Rosemary;Garlic;Salt
+R081,Refined Flour;Potato;Peas;Oil;Spices
+R082,Refined Flour;Moong Dal;Oil;Spices;Salt
+R083,Puffed Rice;Onion;Tomato;Tamarind Chutney;Sev
+R084,Semolina;Potato;Chickpeas;Mint Water;Tamarind
+R085,Potato;Bread Crumbs;Peas;Oil;Spices
+R086,Gram Flour;Yogurt;Sugar;Mustard Seeds;Oil
+R087,Gram Flour;Yogurt;Mustard Seeds;Coconut;Oil
+R088,Urad Dal;Onion;Green Chili;Oil;Salt
+R089,Onion;Gram Flour;Oil;Spices;Salt
+R090,Fox Nuts;Ghee;Salt;Black Pepper;Turmeric
+R091,Chickpeas;Olive Oil;Paprika;Salt;Cumin
+R092,Almonds;Walnuts;Cashews;Pistachios;Peanuts
+R093,Apple;Peanut Butter
+R094,Carrot;Hummus;Olive Oil;Lemon Juice
+R095,Almonds;Raisins;Dark Chocolate Chips;Pumpkin Seeds;Walnuts
+R096,Carrot;Milk;Sugar;Ghee;Cashews
+R097,Rice;Milk;Sugar;Cardamom;Almonds
+R098,Apple;Banana;Strawberries;Milk;Honey
+R099,Whey Protein;Oats;Peanut Butter;Honey;Dark Chocolate
+R100,Dark Chocolate;Almonds;Sea Salt
+R101,Quinoa;Carrot;Beans;Onion;Peanuts
+R102,Ragi;Jowar;Urad Dal;Rice;Fenugreek
+R103,Eggs;Bread Rolls;Onion;Tomato;Green Chili
+R104,Green Gram;Rice;Ginger;Green Chili;Cumin
+R105,Foxtail Millet;Moong Dal;Ghee;Black Pepper;Cashew
+R106,Whole Wheat Flour;Fenugreek Leaves;Yogurt;Spices;Oil
+R107,Sago;Peanuts;Potato;Green Chili;Ghee
+R108,Eggs;Tomato;Bell Pepper;Onion;Olive Oil
+R109,Mixed Berries;Banana;Spinach;Almond Milk;Chia Seeds
+R110,Mushroom;Cheese;Garlic;Bread Crumbs;Olive Oil
+R111,Paneer;Onion;Tomato;Green Chili;Oil
+R112,Chicken Sausage;Eggs;Butter;Salt;Black Pepper
+R113,Corn Flakes;Milk;Sugar;Strawberries
+R114,Vermicelli;Carrot;Peas;Onion;Mustard Seeds
+R115,Ragi Flour;Water;Salt;Ghee
+R116,Chicken;Basmati Rice;Onion;Tomato;Biryani Masala
+R117,Mutton;Basmati Rice;Onion;Yogurt;Spices
+R118,Prawns;Basmati Rice;Onion;Tomato;Coconut Milk
+R119,Basmati Rice;Carrot;Beans;Cauliflower;Spices
+R120,Mushroom;Basmati Rice;Onion;Tomato;Spices
+R121,Paneer;Basmati Rice;Onion;Yogurt;Spices
+R122,Eggs;Basmati Rice;Onion;Tomato;Spices
+R123,Black Lentils;Kidney Beans;Butter;Cream;Refined Flour
+R124,Paneer;Potato;Cream;Cashews;Refined Flour
+R125,Mixed Vegetables;Paneer;Fruits;Cream;Rice
+R126,Basmati Rice;Apple;Pomegranate;Cashew;Saffron
+R127,Cauliflower;Rice;Soy Sauce;Corn Starch;Oil
+R128,Chicken;Noodles;Bell Pepper;Soy Sauce;Oil
+R129,Noodles;Cabbage;Carrot;Capsicum;Soy Sauce
+R130,Rice;Chicken;Eggs;Carrot;Soy Sauce
+R131,Rice;Eggs;Spring Onion;Carrot;Soy Sauce
+R132,Rice;Paneer;Capsicum;Onion;Soy Sauce
+R133,Rice;Prawns;Spring Onion;Peas;Soy Sauce
+R134,Chicken;Rice;Pineapple;Bell Pepper;Vinegar
+R135,Tofu;Noodles;Broccoli;Carrot;Soy Sauce
+R136,Spring Roll Wrappers;Cabbage;Carrot;Oil;Soy Sauce
+R137,Refined Flour;Minced Chicken;Onion;Garlic;Soy Sauce
+R138,Refined Flour;Cabbage;Carrot;Onion;Garlic
+R139,Mixed Vegetables;Vegetable Broth;Soy Sauce;Fried Noodles;Garlic
+R140,Sweet Corn;Vegetable Broth;Corn Starch;Carrot;Spring Onion
+R141,Chicken;Mushroom;Tofu;Vinegar;Soy Sauce
+R142,Spaghetti;Bacon;Eggs;Parmesan Cheese;Black Pepper
+R143,Spaghetti;Minced Beef;Tomato Sauce;Onion;Olive Oil
+R144,Fettuccine;Heavy Cream;Parmesan Cheese;Butter;Garlic
+R145,Lasagna Sheets;Minced Beef;Ricotta Cheese;Tomato Sauce;Mozzarella
+R146,Lasagna Sheets;Spinach;Zucchini;Ricotta Cheese;Tomato Sauce
+R147,Pasta;Basil;Pine Nuts;Parmesan Cheese;Olive Oil
+R148,Ravioli;Spinach;Ricotta Cheese;Tomato Sauce;Olive Oil
+R149,Potato Gnocchi;Tomato Sauce;Garlic;Olive Oil;Basil
+R150,Pizza Base;Mushroom;Mozzarella;Tomato Sauce;Olive Oil
+R151,Pizza Base;Chicken Breast;BBQ Sauce;Mozzarella;Red Onion
+R152,Pizza Base;Pepperoni;Mozzarella;Tomato Sauce;Olive Oil
+R153,Cucumber;Tomato;Feta Cheese;Kalamata Olives;Olive Oil
+R154,Pita Bread;Chicken;Garlic Sauce;Lettuce;Pickles
+R155,Falafel;Hummus;Pita Bread;Cucumber Salad;Tahini
+R156,Eggplant;Tahini;Pita Bread;Olive Oil;Lemon Juice
+R157,Bulgur Wheat;Parsley;Mint;Tomato;Olive Oil
+R158,Eggplant;Minced Lamb;Potato;Bechamel Sauce;Tomato Sauce
+R159,Chicken Breast;Yogurt;Olive Oil;Lemon Juice;Garlic
+R160,Pita Bread;Hummus;Mixed Greens;Tomato;Cucumber
+R161,Zucchini;Eggplant;Bell Pepper;Tomato;Olive Oil
+R162,Onion;Beef Broth Alternative;Baguette;Gruyere Cheese;Butter
+R163,Beef;Egg Noodles;Mushroom;Sour Cream;Onion
+R164,Chicken Breast;Ham;Swiss Cheese;Bread Crumbs;Butter
+R165,Minced Lamb;Potato;Carrot;Peas;Butter
+R166,Cod Fish;Potato;Refined Flour;Oil;Tartar Sauce
+R167,Chicken;Carrot;Potato;Olive Oil;Rosemary
+R168,Puff Pastry;Mushroom;Spinach;Onion;Butter
+R169,Bell Pepper;Minced Beef;Rice;Tomato Sauce;Cheese
+R170,Bell Pepper;Quinoa;Black Beans;Corn;Cheese
+R171,Tortilla;Chicken Breast;Cheddar Cheese;Onion;Bell Pepper
+R172,Tortilla;Black Beans;Corn;Cheddar Cheese;Bell Pepper
+R173,Tortilla Chips;Minced Beef;Cheese Sauce;Jalapeno;Sour Cream
+R174,Tortilla Chips;Black Beans;Cheese Sauce;Guacamole;Salsa
+R175,Taco Shells;Chicken;Lettuce;Cheese;Salsa
+R176,Taco Shells;Black Beans;Lettuce;Cheese;Salsa
+R177,Brown Rice;Chicken Breast;Black Beans;Corn;Guacamole
+R178,Brown Rice;Black Beans;Corn;Guacamole;Salsa
+R179,Sushi Rice;Salmon;Nori;Soy Sauce;Pickled Ginger
+R180,Sushi Rice;Tuna;Nori;Soy Sauce;Wasabi
+R181,Sushi Rice;Crab Stick;Avocado;Cucumber;Nori
+R182,Rice Noodles;Shrimp;Eggs;Peanuts;Tamarind Paste
+R183,Rice Noodles;Tofu;Bean Sprouts;Peanuts;Tamarind Paste
+R184,Chicken;Coconut Milk;Green Curry Paste;Bamboo Shoots;Rice
+R185,Mixed Vegetables;Coconut Milk;Red Curry Paste;Tofu;Rice
+R186,Shrimp;Mushroom;Lemongrass;Galangal;Chili Paste
+R187,Rice Noodles;Beef Slices;Beef Broth;Bean Sprouts;Basil
+R188,Rice Noodles;Chicken;Chicken Broth;Bean Sprouts;Cilantro
+R189,Ramen Noodles;Pork Belly;Pork Broth;Eggs;Seaweed
+R190,Ramen Noodles;Tofu;Vegetable Broth;Mushroom;Corn
+R191,Potato;Peas;Whole Wheat Flour;Tomato;Onion
+R192,Chickpeas;Whole Wheat Flour;Onion;Tomato;Spices
+R193,Paneer;Peas;Whole Wheat Flour;Tomato;Cream
+R194,Baby Potato;Rice;Yogurt;Onion;Spices
+R195,Bottle Gourd;Gram Flour;Rice;Tomato;Onion
+R196,Bottle Gourd;Bengal Gram;Whole Wheat Flour;Tomato;Spices
+R197,Pumpkin;Rice;Mustard Seeds;Onion;Spices
+R198,Kidney Beans;Whole Wheat Flour;Tomato;Onion;Spices
+R199,Black Chickpeas;Rice;Onion;Tomato;Spices
+R200,Soya Chunks;Rice;Onion;Tomato;Spices
+R201,Eggs;Rice;Coconut Milk;Onion;Tomato
+R202,Beef;Coconut;Onion;Curry Leaves;Spices
+R203,Chicken;Coconut;Dry Red Chili;Fennel Seeds;Onion
+R204,Fish;Coconut Milk;Tamarind;Red Chili;Garlic
+R205,Pork;Vinegar;Garlic;Red Chili;Spices
+R206,Chicken;Yogurt;Curry Leaves;Red Chili Powder;Oil
+R207,Mutton;Coconut;Onion;Curry Leaves;Spices
+R208,Fish;Curry Leaves;Green Chili;Yogurt;Oil
+R209,Prawns;Onion;Tomato;Spices;Oil
+R210,Refined Flour;Minced Mutton;Peas;Oil;Spices
+R211,Chicken;Yogurt;Gram Flour;Spices;Oil
+R212,Minced Mutton;Onion;Garlic;Coriander;Spices
+R213,Chicken;Yogurt;Lemon Juice;Tandoori Masala;Oil
+R214,Mutton;Broken Wheat;Lentils;Ghee;Spices
+R215,Beef Shank;Refined Flour;Ghee;Onion;Spices
+R216,Whole Wheat Tortilla;Chicken Tikka;Mint Chutney;Onion;Lettuce
+R217,Whole Wheat Tortilla;Paneer;Mint Chutney;Onion;Capsicum
+R218,Refined Flour;Eggs;Onion;Tomato Ketchup;Oil
+R219,Whole Wheat Flour;Potato;Mixed Vegetables;Spices;Oil
+R220,Pita Bread;Chicken;Garlic Mayonnaise;Pickles;Lettuce
+R221,Oats;Almond Milk;Apple;Cinnamon;Honey
+R222,Oats;Milk;Apple;Cinnamon;Brown Sugar
+R223,Muesli;Yogurt;Honey;Mixed Fruits;Almonds
+R224,Whole Wheat Bread;Peanut Butter;Banana;Chia Seeds
+R225,Spinach;Banana;Apple;Almond Milk;Flax Seeds
+R226,Mixed Berries;Whey Protein;Milk;Oats;Honey
+R227,Refined Flour;Milk;Eggs;Butter;Maple Syrup
+R228,Refined Flour;Milk;Eggs;Butter;Mixed Berries
+R229,White Bread;Eggs;Milk;Butter;Sugar
+R230,Bagel;Cream Cheese
+R231,Refined Flour;Butter;Yeast;Sugar;Milk
+R232,Refined Flour;Sugar;Butter;Blueberries;Eggs
+R233,Whole Wheat Flour;Banana;Sugar;Butter;Walnuts
+R234,Oats;Whole Wheat Flour;Brown Sugar;Butter;Raisins
+R235,Refined Flour;Cocoa Powder;Sugar;Butter;Eggs
+R236,Cream Cheese;Sugar;Graham Crackers;Butter;Eggs
+R237,Milk;Cream;Sugar;Vanilla Extract;Egg Yolks
+R238,Khoya;Refined Flour;Sugar;Ghee;Cardamom
+R239,Chenna;Sugar;Water;Cardamom
+R240,Refined Flour;Sugar;Ghee;Saffron
+R241,Cashews;Sugar;Ghee;Cardamom
+R242,Gram Flour;Sugar;Ghee;Cardamom
+R243,Gram Flour;Sugar;Ghee;Almonds
+R244,Vermicelli;Milk;Sugar;Ghee;Cashews
+R245,Carrot;Milk;Sugar;Ghee;Almonds
+R246,Milk;Custard Powder;Sugar;Apple;Banana
+R247,Dark Chocolate;Heavy Cream;Sugar;Eggs;Vanilla Extract
+R248,Heavy Cream;Milk;Sugar;Gelatin;Vanilla Extract
+R249,Mascarpone Cheese;Ladyfingers;Coffee;Sugar;Eggs
+R250,Yogurt;Mango Pulp;Sugar;Cardamom;Milk
+R251,Yogurt;Sugar;Water;Rose Water;Cardamom
+R252,Yogurt;Water;Cumin Powder;Salt;Mint
+R253,Milk;Coffee Powder;Sugar;Ice Cream
+R254,Milk;Coffee Decoction;Sugar;Water
+R255,Milk;Water;Tea Leaves;Sugar;Ginger
+R256,Water;Green Tea Leaves
+R257,Water;Tea Leaves;Lemon Juice;Sugar;Mint
+R258,Oranges
+R259,Apples
+R260,Watermelon;Mint;Black Salt
+R261,Raw Mango;Sugar;Cumin Powder;Black Salt;Mint
+R262,Water;Jaljeera Powder;Mint;Lemon Juice;Boondi
+R263,Milk;Sugar;Almonds;Fennel Seeds;Rose Water
+R264,Milk;Rooh Afza Syrup;Ice
+R265,Pineapple;Sugar
+R266,Carrot
+R267,Beetroot;Carrot;Apple;Lemon Juice
+R268,Apple;Beetroot;Carrot
+R269,Apple;Orange;Pineapple;Grapes
+R270,Tomato;Salt;Black Pepper
+R271,Pomegranate
+R272,Grapes
+R273,Papaya;Milk;Sugar;Ice
+R274,Sapodilla;Milk;Sugar;Ice
+R275,Strawberries;Milk;Sugar;Ice Cream
+R276,Milk;Vanilla Ice Cream;Sugar;Vanilla Extract
+R277,Milk;Chocolate Ice Cream;Cocoa Powder;Sugar
+R278,Milk;Oreo Cookies;Vanilla Ice Cream;Chocolate Syrup
+R279,Milk;KitKat;Vanilla Ice Cream;Chocolate Syrup
+R280,Milk;Cocoa Powder;Sugar;Ice
+R281,Mint Leaves;Lemon Juice;Sugar Syrup;Soda Water;Ice
+R282,Pineapple Juice;Coconut Milk;Sugar Syrup;Ice
+R283,Blue Curacao Syrup;Lemon Juice;Soda Water;Ice
+R284,Mixed Fruit Juices;Sugar Syrup;Lemon Juice;Soda Water
+R285,Tea Infusion;Peach Syrup;Lemon Juice;Ice
+R286,Tea Infusion;Lemon Juice;Sugar Syrup;Ice
+R287,Lemon Juice;Water;Sugar;Salt
+R288,Tender Coconut Water
+R289,Sugarcane;Ginger;Lemon;Mint
+R290,Kokum Syrup;Water;Sugar;Cumin Powder;Black Salt
+R291,Milk;Rose Syrup;Sugar;Ice
+R292,Milk;Almond Paste;Sugar;Saffron;Cardamom
+R293,Milk;Pistachios;Sugar;Saffron;Cardamom
+R294,Milk;Malt Powder;Sugar
+R295,Soy Milk;Sugar;Vanilla Extract
+R296,Oat Milk;Espresso
+R297,Milk;Matcha Powder;Honey
+R298,Milk;Turmeric;Honey;Black Pepper;Cinnamon
+R299,Water;Green Tea;Saffron;Cardamom;Almonds
+R300,Water;Tulsi Leaves;Ginger;Honey;Lemon
+R301,Egg;Green Chili;Soy Sauce;Roti
+R302,Flattened Rice;Mixed Veg
+R303,Lentils;Paneer
+R304,Spinach;Tikki Base;Spices
+R305,Lentils;Paneer
+R306,Potato;Smoothie Base;Spices
+R307,Rice;Urad Dal;Rava
+R308,Mushroom;Yogurt;Spices;Appam
+R309,Pork;Capsicum;Coriander Seeds;Appam
+R310,Corn;Vada Base;Spices
+R311,Paneer;Coconut;Cashew;Jeera Rice
+R312,Pork;Yogurt;Spices;Appam
+R313,Fish;Coconut;Cashew;Roti
+R314,Whole Wheat Flour;Mixed Veg;Spices
+R315,Whole Wheat Flour;Methi;Spices
+R316,Whole Wheat Flour;Keema;Spices
+R317,Rice;Urad Dal;Onion
+R318,Lentils;Egg
+R319,Chana;Capsicum;Coriander Seeds;Roti
+R320,Mutton;Yogurt;Kashmiri Chili;Rice
+R321,Mushroom;Tikki Base;Spices
+R322,Quinoa;Cutlet Base;Spices
+R323,Egg;Smoothie Base;Spices
+R324,Rice;Urad Dal;Egg
+R325,Mixed Veg;Tomato;Butter;Cream;Jeera Rice
+R326,Prawn;Spinach;Mustard Leaves;Roti
+R327,Mixed Veg;Vinegar;Red Chili;Paratha
+R328,Chicken;Coconut;Cashew;Noodles
+R329,Mushroom;Samosa Base;Spices
+R330,Rice;Urad Dal;Plain
+R331,Paneer;Soy Sauce;Garlic;Corn Starch;Jeera Rice
+R332,Egg;Tikki Base;Spices
+R333,Paneer;Coconut;Fennel;Black Pepper;Roti
+R334,Beef;Coconut;Fennel;Black Pepper;Paratha
+R335,Pork;Soy Sauce;Garlic;Corn Starch;Roti
+R336,Potato;Pakoda Base;Spices
+R337,Rice;Urad Dal;Egg
+R338,Lentils;Onion
+R339,Rice;Urad Dal;Paneer
+R340,Corn;Sandwich Base;Spices
+R341,Rice;Urad Dal;Oats
+R342,Chicken;Tomato;Butter;Cream;Appam
+R343,Rajma;Spinach;Mustard Leaves;Appam
+R344,Paneer;Yogurt;Kashmiri Chili;Appam
+R345,Tofu;Yogurt;Kashmiri Chili;Roti
+R346,Tofu;Green Chili;Soy Sauce;Noodles
+R347,Whole Wheat Flour;Mooli;Spices
+R348,Gram Flour;Aloo
+R349,Gram Flour;Aloo
+R350,Flattened Rice;Methi
+R351,Mutton;Ghee;Dry Red Chili;Appam
+R352,Onion;Tikki Base;Spices
+R353,Rice;Urad Dal;Millet
+R354,Paneer;Coconut Milk;Ginger;Appam
+R355,Egg;Roll Base;Spices
+R356,Rajma;Soy Sauce;Garlic;Corn Starch;Appam
+R357,Whole Wheat Flour;Aloo;Spices
+R358,Gram Flour;Gobi
+R359,Aloo;Yogurt;Kashmiri Chili;Appam
+R360,Whole Wheat Flour;Gobi;Spices
+R361,Rice;Urad Dal;Millet
+R362,Prawn;Tomato;Butter;Cream;Noodles
+R363,Whole Wheat Flour;Paneer;Spices
+R364,Potato;Roll Base;Spices
+R365,Egg;Samosa Base;Spices
+R366,Soya Chunks;Coconut Milk;Ginger;Jeera Rice
+R367,Spinach;Samosa Base;Spices
+R368,Rice;Urad Dal;Oats
+R369,Tofu;Soy Sauce;Garlic;Corn Starch;Appam
+R370,Rice;Urad Dal;Masala
+R371,Lentils;Millet
+R372,Mixed Fruit;Roll Base;Spices
+R373,Soya Chunks;Yogurt;Kashmiri Chili;Appam
+R374,Rajma;Capsicum;Coriander Seeds;Paratha
+R375,Flattened Rice;Mooli
+R376,Mixed Veg;Ghee;Dry Red Chili;Noodles
+R377,Potato;Vada Base;Spices
+R378,Lentils;Oats
+R379,Lentils;Oats
+R380,Whole Wheat Flour;Methi;Spices
+R381,Paneer;Samosa Base;Spices
+R382,Corn;Soup Base;Spices
+R383,Whole Wheat Flour;Egg;Spices
+R384,Aloo;Ghee;Dry Red Chili;Paratha
+R385,Tofu;Ghee;Dry Red Chili;Paratha
+R386,Paneer;Smoothie Base;Spices
+R387,Onion;Samosa Base;Spices
+R388,Mixed Fruit;Cutlet Base;Spices
+R389,Lentils;Plain
+R390,Semolina;Podi
+R391,Rice;Urad Dal;Rava
+R392,Mushroom;Spinach;Mustard Leaves;Jeera Rice
+R393,Paneer;Sandwich Base;Spices
+R394,Paneer;Yogurt;Spices;Rice
+R395,Lentils;Podi
+R396,Rice;Urad Dal;Millet
+R397,Mixed Fruit;Tikki Base;Spices
+R398,Mushroom;Cutlet Base;Spices
+R399,Fish;Green Chili;Soy Sauce;Paratha
+R400,Gram Flour;Keema
+R401,Rice;Urad Dal;Rava
+R402,Mixed Fruit;Sandwich Base;Spices
+R403,Lentils;Podi
+R404,Rice;Urad Dal;Ragi
+R405,Gram Flour;Mooli
+R406,Soya Chunks;Yogurt;Spices;Rice
+R407,Quinoa;Vada Base;Spices
+R408,Lentils;Podi
+R409,Egg;Coconut;Cashew;Roti
+R410,Beef;Green Chili;Soy Sauce;Appam
+R411,Prawn;Yogurt;Spices;Jeera Rice
+R412,Chana;Yogurt;Spices;Noodles
+R413,Corn;Salad Base;Spices
+R414,Semolina;Millet
+R415,Egg;Pakoda Base;Spices
+R416,Rice;Urad Dal;Masala
+R417,Potato;Tikki Base;Spices
+R418,Onion;Soup Base;Spices
+R419,Rajma;Yogurt;Spices;Roti
+R420,Whole Wheat Flour;Plain;Spices
+R421,Rice;Urad Dal;Masala
+R422,Quinoa;Roll Base;Spices
+R423,Rice;Urad Dal;Plain
+R424,Tofu;Spinach;Mustard Leaves;Noodles
+R425,Mixed Fruit;Soup Base;Spices
+R426,Egg;Coconut Milk;Ginger;Naan
+R427,Gram Flour;Palak
+R428,Mixed Veg;Yogurt;Kashmiri Chili;Jeera Rice
+R429,Whole Wheat Flour;Mooli;Spices
+R430,Aloo;Green Chili;Soy Sauce;Noodles
+R431,Semolina;Masala
+R432,Lentils;Millet
+R433,Soya Chunks;Ghee;Dry Red Chili;Rice
+R434,Potato;Samosa Base;Spices
+R435,Egg;Coconut;Fennel;Black Pepper;Roti
+R436,Gram Flour;Mixed Veg
+R437,Paneer;Ghee;Dry Red Chili;Roti
+R438,Rice;Urad Dal;Oats
+R439,Mixed Fruit;Salad Base;Spices
+R440,Pork;Green Chili;Soy Sauce;Rice
+R441,Chicken;Samosa Base;Spices
+R442,Lentils;Oats
+R443,Rice;Urad Dal;Paneer
+R444,Soya Chunks;Capsicum;Coriander Seeds;Noodles
+R445,Chana;Spinach;Mustard Leaves;Paratha
+R446,Corn;Tikki Base;Spices
+R447,Rice;Urad Dal;Ragi
+R448,Chicken;Tikki Base;Spices
+R449,Quinoa;Tikki Base;Spices
+R450,Paneer;Capsicum;Coriander Seeds;Rice
+R451,Spinach;Sandwich Base;Spices
+R452,Lentils;Masala
+R453,Semolina;Onion
+R454,Mixed Veg;Coconut;Fennel;Black Pepper;Rice
+R455,Rice;Urad Dal;Onion
+R456,Pork;Tomato;Butter;Cream;Rice
+R457,Tofu;Vinegar;Red Chili;Jeera Rice
+R458,Mixed Veg;Coconut;Cashew;Paratha
+R459,Onion;Roll Base;Spices
+R460,Gram Flour;Methi
+R461,Gram Flour;Egg
+R462,Gram Flour;Egg
+R463,Chicken;Vinegar;Red Chili;Rice
+R464,Paneer;Tikki Base;Spices
+R465,Lentils;Rava
+R466,Flattened Rice;Gobi
+R467,Beef;Tomato;Butter;Cream;Appam
+R468,Flattened Rice;Egg
+R469,Beef;Spinach;Mustard Leaves;Paratha
+R470,Rice;Urad Dal;Onion
+R471,Flattened Rice;Aloo
+R472,Spinach;Salad Base;Spices
+R473,Quinoa;Pakoda Base;Spices
+R474,Rajma;Green Chili;Soy Sauce;Jeera Rice
+R475,Fish;Yogurt;Kashmiri Chili;Jeera Rice
+R476,Rice;Urad Dal;Ragi
+R477,Whole Wheat Flour;Palak;Spices
+R478,Gram Flour;Plain
+R479,Fish;Tomato;Butter;Cream;Roti
+R480,Aloo;Tomato;Butter;Cream;Paratha
+R481,Prawn;Yogurt;Kashmiri Chili;Roti
+R482,Prawn;Coconut Milk;Ginger;Paratha
+R483,Gram Flour;Mixed Veg
+R484,Rice;Urad Dal;Millet
+R485,Soya Chunks;Coconut;Cashew;Appam
+R486,Aloo;Spinach;Mustard Leaves;Appam
+R487,Lentils;Plain
+R488,Quinoa;Salad Base;Spices
+R489,Whole Wheat Flour;Palak;Spices
+R490,Egg;Sandwich Base;Spices
+R491,Whole Wheat Flour;Keema;Spices
+R492,Semolina;Oats
+R493,Pork;Coconut;Fennel;Black Pepper;Roti
+R494,Paneer;Soup Base;Spices
+R495,Whole Wheat Flour;Mixed Veg;Spices
+R496,Potato;Salad Base;Spices
+R497,Rice;Urad Dal;Egg
+R498,Rice;Urad Dal;Plain
+R499,Mushroom;Capsicum;Coriander Seeds;Rice
+R500,Spinach;Vada Base;Spices
+R501,Rice;Urad Dal;Oats
+R502,Whole Wheat Flour;Methi;Spices
+R503,Whole Wheat Flour;Egg;Spices
+R504,Onion;Smoothie Base;Spices
+R505,Rice;Urad Dal;Oats
+R506,Whole Wheat Flour;Keema;Spices
+R507,Semolina;Ragi
+R508,Lentils;Egg
+R509,Potato;Sandwich Base;Spices
+R510,Prawn;Vinegar;Red Chili;Jeera Rice
+R511,Mutton;Spinach;Mustard Leaves;Roti
+R512,Paneer;Vinegar;Red Chili;Roti
+R513,Rajma;Yogurt;Kashmiri Chili;Noodles
+R514,Chana;Vinegar;Red Chili;Rice
+R515,Chicken;Roll Base;Spices
+R516,Chicken;Yogurt;Kashmiri Chili;Roti
+R517,Rice;Urad Dal;Podi
+R518,Prawn;Green Chili;Soy Sauce;Paratha
+R519,Chicken;Soy Sauce;Garlic;Corn Starch;Roti
+R520,Whole Wheat Flour;Plain;Spices
+R521,Flattened Rice;Plain
+R522,Rice;Urad Dal;Rava
+R523,Whole Wheat Flour;Mooli;Spices
+R524,Semolina;Egg
+R525,Egg;Spinach;Mustard Leaves;Paratha
+R526,Gram Flour;Gobi
+R527,Prawn;Ghee;Dry Red Chili;Roti
+R528,Rice;Urad Dal;Masala
+R529,Spinach;Pakoda Base;Spices
+R530,Gram Flour;Plain
+R531,Rice;Urad Dal;Rava
+R532,Fish;Yogurt;Spices;Rice
+R533,Rice;Urad Dal;Masala
+R534,Potato;Soup Base;Spices
+R535,Rice;Urad Dal;Ragi
+R536,Tofu;Yogurt;Spices;Noodles
+R537,Fish;Coconut Milk;Ginger;Rice
+R538,Rajma;Tomato;Butter;Cream;Naan
+R539,Mutton;Green Chili;Soy Sauce;Jeera Rice
+R540,Rice;Urad Dal;Ragi
+R541,Whole Wheat Flour;Mixed Veg;Spices
+R542,Rice;Urad Dal;Ragi
+R543,Onion;Sandwich Base;Spices
+R544,Chicken;Spinach;Mustard Leaves;Roti
+R545,Gram Flour;Keema
+R546,Paneer;Green Chili;Soy Sauce;Roti
+R547,Rice;Urad Dal;Podi
+R548,Soya Chunks;Spinach;Mustard Leaves;Rice
+R549,Semolina;Plain
+R550,Mushroom;Coconut Milk;Ginger;Rice
+R551,Rice;Urad Dal;Podi
+R552,Corn;Smoothie Base;Spices
+R553,Prawn;Coconut;Fennel;Black Pepper;Rice
+R554,Soya Chunks;Soy Sauce;Garlic;Corn Starch;Paratha
+R555,Tofu;Tomato;Butter;Cream;Appam
+R556,Whole Wheat Flour;Paneer;Spices
+R557,Mixed Veg;Soy Sauce;Garlic;Corn Starch;Roti
+R558,Mutton;Coconut;Fennel;Black Pepper;Jeera Rice
+R559,Potato;Cutlet Base;Spices
+R560,Chana;Coconut;Cashew;Appam
+R561,Whole Wheat Flour;Keema;Spices
+R562,Paneer;Salad Base;Spices
+R563,Fish;Capsicum;Coriander Seeds;Noodles
+R564,Gram Flour;Methi
+R565,Pork;Yogurt;Kashmiri Chili;Roti
+R566,Rice;Urad Dal;Paneer
+R567,Chana;Ghee;Dry Red Chili;Roti
+R568,Rice;Urad Dal;Egg
+R569,Aloo;Vinegar;Red Chili;Jeera Rice
+R570,Lentils;Onion
+R571,Chicken;Ghee;Dry Red Chili;Noodles
+R572,Tofu;Coconut Milk;Ginger;Naan
+R573,Rice;Urad Dal;Paneer
+R574,Chicken;Coconut Milk;Ginger;Noodles
+R575,Quinoa;Sandwich Base;Spices
+R576,Chana;Green Chili;Soy Sauce;Appam
+R577,Rice;Urad Dal;Podi
+R578,Corn;Roll Base;Spices
+R579,Whole Wheat Flour;Paneer;Spices
+R580,Fish;Coconut;Fennel;Black Pepper;Rice
+R581,Rice;Urad Dal;Podi
+R582,Soya Chunks;Vinegar;Red Chili;Rice
+R583,Aloo;Capsicum;Coriander Seeds;Roti
+R584,Chicken;Soup Base;Spices
+R585,Egg;Vada Base;Spices
+R586,Rajma;Coconut Milk;Ginger;Appam
+R587,Pork;Coconut Milk;Ginger;Jeera Rice
+R588,Mutton;Vinegar;Red Chili;Paratha
+R589,Mushroom;Smoothie Base;Spices
+R590,Mushroom;Soy Sauce;Garlic;Corn Starch;Noodles
+R591,Fish;Soy Sauce;Garlic;Corn Starch;Naan
+R592,Gram Flour;Paneer
+R593,Paneer;Tomato;Butter;Cream;Jeera Rice
+R594,Rice;Urad Dal;Paneer
+R595,Rajma;Coconut;Cashew;Roti
+R596,Chicken;Sandwich Base;Spices
+R597,Onion;Pakoda Base;Spices
+R598,Rice;Urad Dal;Plain
+R599,Tofu;Capsicum;Coriander Seeds;Rice
+R600,Mushroom;Sandwich Base;Spices
+R601,Whole Wheat Flour;Palak;Spices
+R602,Lentils;Masala
+R603,Prawn;Capsicum;Coriander Seeds;Roti
+R604,Egg;Cutlet Base;Spices
+R605,Mutton;Yogurt;Spices;Roti
+R606,Egg;Soup Base;Spices
+R607,Mushroom;Coconut;Cashew;Noodles
+R608,Paneer;Pakoda Base;Spices
+R609,Lentils;Onion
+R610,Onion;Cutlet Base;Spices
+R611,Lentils;Millet
+R612,Mixed Fruit;Samosa Base;Spices
+R613,Flattened Rice;Keema
+R614,Lentils;Ragi
+R615,Lentils;Plain
+R616,Lentils;Masala
+R617,Mutton;Tomato;Butter;Cream;Naan
+R618,Whole Wheat Flour;Methi;Spices
+R619,Mixed Fruit;Vada Base;Spices
+R620,Gram Flour;Plain
+R621,Mushroom;Vada Base;Spices
+R622,Paneer;Roll Base;Spices
+R623,Lentils;Egg
+R624,Aloo;Coconut Milk;Ginger;Jeera Rice
+R625,Whole Wheat Flour;Aloo;Spices
+R626,Gram Flour;Paneer
+R627,Egg;Ghee;Dry Red Chili;Noodles
+R628,Rajma;Ghee;Dry Red Chili;Appam
+R629,Quinoa;Smoothie Base;Spices
+R630,Whole Wheat Flour;Gobi;Spices
+R631,Soya Chunks;Coconut;Fennel;Black Pepper;Jeera Rice
+R632,Gram Flour;Mixed Veg
+R633,Gram Flour;Paneer
+R634,Chana;Coconut;Fennel;Black Pepper;Paratha
+R635,Spinach;Smoothie Base;Spices
+R636,Rice;Urad Dal;Masala
+R637,Chana;Tomato;Butter;Cream;Roti
+R638,Mushroom;Roll Base;Spices
+R639,Aloo;Coconut;Fennel;Black Pepper;Naan
+R640,Mixed Veg;Spinach;Mustard Leaves;Appam
+R641,Egg;Yogurt;Spices;Rice
+R642,Paneer;Cutlet Base;Spices
+R643,Whole Wheat Flour;Paneer;Spices
+R644,Prawn;Coconut;Cashew;Noodles
+R645,Mutton;Soy Sauce;Garlic;Corn Starch;Rice
+R646,Chicken;Capsicum;Coriander Seeds;Rice
+R647,Egg;Salad Base;Spices
+R648,Pork;Spinach;Mustard Leaves;Noodles
+R649,Rice;Urad Dal;Millet
+R650,Chicken;Pakoda Base;Spices
+R651,Rice;Urad Dal;Onion
+R652,Gram Flour;Egg
+R653,Mutton;Coconut Milk;Ginger;Appam
+R654,Semolina;Rava
+R655,Chana;Coconut Milk;Ginger;Jeera Rice
+R656,Chicken;Yogurt;Spices;Appam
+R657,Rice;Urad Dal;Plain
+R658,Flattened Rice;Paneer
+R659,Aloo;Yogurt;Spices;Roti
+R660,Rice;Urad Dal;Podi
+R661,Rice;Urad Dal;Onion
+R662,Pork;Coconut;Cashew;Naan
+R663,Corn;Cutlet Base;Spices
+R664,Onion;Vada Base;Spices
+R665,Gram Flour;Mooli
+R666,Mushroom;Tomato;Butter;Cream;Jeera Rice
+R667,Mixed Veg;Yogurt;Spices;Noodles
+R668,Tofu;Coconut;Cashew;Naan
+R669,Onion;Salad Base;Spices
+R670,Corn;Samosa Base;Spices
+R671,Rice;Urad Dal;Egg
+R672,Fish;Spinach;Mustard Leaves;Roti
+R673,Egg;Soy Sauce;Garlic;Corn Starch;Jeera Rice
+R674,Mushroom;Ghee;Dry Red Chili;Noodles
+R675,Chana;Yogurt;Kashmiri Chili;Roti
+R676,Lentils;Ragi
+R677,Egg;Tomato;Butter;Cream;Rice
+R678,Rajma;Vinegar;Red Chili;Noodles
+R679,Gram Flour;Palak
+R680,Semolina;Paneer
+R681,Rice;Urad Dal;Onion
+R682,Lentils;Rava
+R683,Whole Wheat Flour;Gobi;Spices
+R684,Flattened Rice;Palak
+R685,Mushroom;Salad Base;Spices
+R686,Beef;Ghee;Dry Red Chili;Paratha
+R687,Gram Flour;Aloo
+R688,Chicken;Vada Base;Spices
+R689,Lentils;Ragi
+R690,Whole Wheat Flour;Gobi;Spices
+R691,Egg;Yogurt;Kashmiri Chili;Rice
+R692,Soya Chunks;Tomato;Butter;Cream;Naan
+R693,Spinach;Soup Base;Spices
+R694,Mixed Veg;Green Chili;Soy Sauce;Noodles
+R695,Whole Wheat Flour;Palak;Spices
+R696,Lentils;Paneer
+R697,Beef;Yogurt;Spices;Appam
+R698,Rice;Urad Dal;Oats
+R699,Mushroom;Pakoda Base;Spices
+R700,Rajma;Coconut;Fennel;Black Pepper;Rice

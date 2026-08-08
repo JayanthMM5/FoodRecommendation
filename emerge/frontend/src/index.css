@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Figtree:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    margin: 0;
+    font-family: 'Figtree', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Manrope', sans-serif;
+    letter-spacing: -0.02em;
+}
+
+code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+@layer base {
+    :root {
+        --background: 48 14% 97%;  /* #F7F8F6 */
+        --foreground: 120 8% 10%;  /* #1A1D1A */
+        --card: 0 0% 100%;  /* #FFFFFF */
+        --card-foreground: 120 8% 10%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 120 8% 10%;
+        --primary: 144 23% 29%;  /* #3B5A40 */
+        --primary-foreground: 0 0% 100%;
+        --secondary: 21 37% 55%;  /* #C07559 */
+        --secondary-foreground: 0 0% 100%;
+        --muted: 120 7% 88%;  /* #E1E4E1 */
+        --muted-foreground: 120 5% 38%;  /* #5C635D */
+        --accent: 21 37% 55%;
+        --accent-foreground: 0 0% 100%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 120 7% 88%;  /* #E1E4E1 */
+        --input: 120 7% 88%;
+        --ring: 144 23% 29%;
+        --success: 136 25% 38%;  /* #477853 */
+        --warning: 37 49% 56%;  /* #D49A4C */
+        --radius: 0.5rem;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+@layer base {
+    [data-debug-wrapper="true"] {
+        display: contents !important;
+    }
+
+    [data-debug-wrapper="true"] > * {
+        margin-left: inherit;
+        margin-right: inherit;
+        margin-top: inherit;
+        margin-bottom: inherit;
+        padding-left: inherit;
+        padding-right: inherit;
+        padding-top: inherit;
+        padding-bottom: inherit;
+        column-gap: inherit;
+        row-gap: inherit;
+        gap: inherit;
+        border-left-width: inherit;
+        border-right-width: inherit;
+        border-top-width: inherit;
+        border-bottom-width: inherit;
+        border-left-style: inherit;
+        border-right-style: inherit;
+        border-top-style: inherit;
+        border-bottom-style: inherit;
+        border-left-color: inherit;
+        border-right-color: inherit;
+        border-top-color: inherit;
+        border-bottom-color: inherit;
+    }
+}

@@ -1,0 +1,796 @@
+Disease,Category,Increase_Nutrients,Decrease_Nutrients
+Typhoid,Infectious,"Water Intake
+Protein g
+Vitamin C mg
+Zinc mg
+Potassium mg
+Magnesium mg
+Vitamin B1 mg
+Antioxidants
+Calcium mg","Saturated Fat
+Trans Fat
+Insoluble Fiber
+Sugar g"
+High Fever,General,"Water Intake
+Vitamin C mg
+Zinc mg
+Potassium mg
+Magnesium mg
+Vitamin A mcg
+Antioxidants
+Protein g
+Vitamin B6 mg","Saturated Fat
+Trans Fat
+Sugar g
+Refined Carbohydrates"
+Diarrhea,Digestive,"Water Intake
+Sodium mg
+Potassium mg
+Zinc mg
+Magnesium mg
+Soluble Fiber
+Protein g
+Calcium mg
+Vitamin B12 mcg","Insoluble Fiber
+Saturated Fat
+Sugar g
+Trans Fat"
+Vomiting,Digestive,"Water Intake
+Potassium mg
+Sodium mg
+Magnesium mg
+Vitamin B6 mg
+Zinc mg
+Protein g
+Calcium mg
+Vitamin C mg","Saturated Fat
+Trans Fat
+Sugar g
+Insoluble Fiber"
+Food Allergy,Allergy,"Vitamin C mg
+Omega3 g
+Vitamin D IU
+Antioxidants
+Zinc mg
+Magnesium mg
+Selenium mcg
+Polyphenols
+Vitamin E mg","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+Skin Allergy,Allergy,"Vitamin C mg
+Omega3 g
+Vitamin E mg
+Zinc mg
+Antioxidants
+Vitamin D IU
+Selenium mcg
+Magnesium mg
+Polyphenols","Saturated Fat
+Trans Fat
+Sugar g
+Refined Carbohydrates"
+Common Cold,Infectious,"Vitamin C mg
+Zinc mg
+Vitamin D IU
+Antioxidants
+Water Intake
+Vitamin A mcg
+Selenium mcg
+Magnesium mg
+Protein g","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+Influenza,Infectious,"Vitamin C mg
+Zinc mg
+Vitamin D IU
+Protein g
+Water Intake
+Antioxidants
+Selenium mcg
+Magnesium mg
+Potassium mg","Saturated Fat
+Trans Fat
+Sugar g
+Refined Carbohydrates"
+Dengue Fever,Infectious,"Water Intake
+Vitamin C mg
+Iron mg
+Zinc mg
+Protein g
+Vitamin A mcg
+Antioxidants
+Vitamin B9 Folate mcg
+Potassium mg","Saturated Fat
+Trans Fat
+Sugar g"
+Malaria,Infectious,"Iron mg
+Vitamin C mg
+Protein g
+Zinc mg
+Vitamin A mcg
+Vitamin B9 Folate mcg
+Antioxidants
+Water Intake
+Magnesium mg","Saturated Fat
+Trans Fat
+Sugar g"
+Constipation,Digestive,"Insoluble Fiber
+Fiber g
+Water Intake
+Magnesium mg
+Soluble Fiber
+Potassium mg
+Vitamin C mg
+Fat g","Refined Carbohydrates
+Saturated Fat
+Trans Fat
+Sugar g"
+Acidity,Digestive,"Fiber g
+Magnesium mg
+Calcium mg
+Water Intake
+Vitamin C mg
+Antioxidants
+Protein g
+Carbohydrates g","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+GERD,Digestive,"Fiber g
+Protein g
+Magnesium mg
+Vitamin B12 mcg
+Water Intake
+Antioxidants
+Vitamin C mg
+Calcium mg
+Carbohydrates g","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+Gastritis,Digestive,"Vitamin C mg
+Antioxidants
+Fiber g
+Protein g
+Vitamin A mcg
+Zinc mg
+Omega3 g
+Vitamin E mg
+Polyphenols","Saturated Fat
+Trans Fat
+Sodium mg
+Sugar g"
+Indigestion,Digestive,"Fiber g
+Water Intake
+Magnesium mg
+Vitamin B1 mg
+Zinc mg
+Protein g
+Potassium mg
+Antioxidants
+Soluble Fiber","Saturated Fat
+Trans Fat
+Sugar g
+Refined Carbohydrates"
+IBS,Digestive,"Soluble Fiber
+Water Intake
+Magnesium mg
+Omega3 g
+Vitamin D IU
+Zinc mg
+Vitamin B1 mg
+Protein g","Insoluble Fiber
+Saturated Fat
+Sugar g
+Trans Fat"
+Peptic Ulcer,Digestive,"Vitamin C mg
+Zinc mg
+Vitamin A mcg
+Antioxidants
+Fiber g
+Vitamin E mg
+Polyphenols
+Protein g","Saturated Fat
+Trans Fat
+Sodium mg
+Sugar g"
+Jaundice,Liver,"Water Intake
+Vitamin C mg
+Antioxidants
+Vitamin B12 mcg
+Vitamin B9 Folate mcg
+Protein g
+Magnesium mg
+Potassium mg
+Vitamin K mcg","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+Fatty Liver Disease,Liver,"Omega3 g
+Fiber g
+Antioxidants
+Vitamin E mg
+Vitamin C mg
+Protein g
+Magnesium mg
+Polyphenols","Sugar g
+Saturated Fat
+Trans Fat
+Refined Carbohydrates"
+Diabetes Type 2,Metabolic,"Fiber g
+Soluble Fiber
+Protein g
+Magnesium mg
+Chromium
+Omega3 g
+Vitamin D IU
+Antioxidants
+Carbohydrates g","Sugar g
+Refined Carbohydrates
+Glycemic Index
+Trans Fat
+Saturated Fat"
+Prediabetes,Metabolic,"Fiber g
+Soluble Fiber
+Magnesium mg
+Chromium
+Vitamin D IU
+Omega3 g
+Antioxidants
+Carbohydrates g
+Protein g","Sugar g
+Refined Carbohydrates
+Glycemic Load
+Trans Fat"
+Hypoglycemia,Metabolic,"Carbohydrates g
+Protein g
+Fiber g
+Magnesium mg
+Chromium
+Fat g
+Vitamin B3 mg
+Potassium mg
+Soluble Fiber","Sugar g
+Refined Carbohydrates
+Glycemic Index
+Trans Fat"
+Hypertension,Cardiovascular,"Potassium mg
+Magnesium mg
+Calcium mg
+Fiber g
+Omega3 g
+Vitamin D IU
+Antioxidants
+Vitamin C mg
+Water Intake","Sodium mg
+Saturated Fat
+Trans Fat
+Sugar g"
+High Cholesterol,Cardiovascular,"Soluble Fiber
+Omega3 g
+Antioxidants
+Vitamin E mg
+Polyphenols
+Magnesium mg
+Vitamin C mg
+Fiber g","Saturated Fat
+Trans Fat
+Cholesterol
+Refined Carbohydrates"
+Obesity,Metabolic,"Fiber g
+Protein g
+Water Intake
+Vitamin D IU
+Omega3 g
+Magnesium mg
+Antioxidants
+Insoluble Fiber","Sugar g
+Saturated Fat
+Trans Fat
+Refined Carbohydrates
+Cholesterol"
+Underweight,General,"Protein g
+Fat g
+Carbohydrates g
+Calcium mg
+Iron mg
+Zinc mg
+Vitamin D IU
+Omega3 g
+Magnesium mg","Trans Fat
+Sugar g
+Refined Carbohydrates"
+Iron Deficiency Anemia,Deficiency,"Iron mg
+Vitamin C mg
+Vitamin B12 mcg
+Vitamin B9 Folate mcg
+Protein g
+Copper mg
+Vitamin A mcg
+Vitamin B6 mg
+Zinc mg","Calcium mg
+Polyphenols
+Saturated Fat"
+Vitamin D Deficiency,Deficiency,"Vitamin D IU
+Calcium mg
+Magnesium mg
+Phosphorus mg
+Vitamin K mcg
+Omega3 g
+Zinc mg
+Protein g
+Fat g","Sugar g
+Saturated Fat
+Trans Fat"
+Vitamin B12 Deficiency,Deficiency,"Vitamin B12 mcg
+Protein g
+Iron mg
+Vitamin B9 Folate mcg
+Vitamin B6 mg
+Zinc mg
+Calcium mg
+Vitamin C mg
+Omega3 g","Sugar g
+Refined Carbohydrates
+Trans Fat"
+Calcium Deficiency,Deficiency,"Calcium mg
+Vitamin D IU
+Magnesium mg
+Vitamin K mcg
+Phosphorus mg
+Protein g
+Zinc mg
+Vitamin C mg
+Omega3 g","Sodium mg
+Saturated Fat
+Trans Fat
+Sugar g"
+Osteoporosis,Bone,"Calcium mg
+Vitamin D IU
+Vitamin K mcg
+Magnesium mg
+Phosphorus mg
+Protein g
+Copper mg
+Zinc mg
+Manganese","Sodium mg
+Saturated Fat
+Sugar g
+Trans Fat"
+Joint Pain,General,"Omega3 g
+Vitamin D IU
+Calcium mg
+Antioxidants
+Vitamin C mg
+Magnesium mg
+Selenium mcg
+Vitamin E mg
+Zinc mg","Saturated Fat
+Trans Fat
+Sugar g
+Refined Carbohydrates"
+Muscle Cramps,General,"Magnesium mg
+Potassium mg
+Calcium mg
+Sodium mg
+Vitamin B6 mg
+Water Intake
+Vitamin D IU
+Protein g
+Omega3 g","Saturated Fat
+Trans Fat
+Sugar g
+Refined Carbohydrates"
+Headache,General,"Water Intake
+Magnesium mg
+Vitamin B2 mg
+Omega3 g
+Potassium mg
+Vitamin B6 mg
+Antioxidants
+Calcium mg
+Vitamin D IU","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+Migraine,Neurological,"Magnesium mg
+Vitamin B2 mg
+Omega3 g
+Vitamin D IU
+Potassium mg
+Antioxidants
+Water Intake
+Vitamin B6 mg","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+Asthma,Respiratory,"Omega3 g
+Vitamin C mg
+Vitamin D IU
+Vitamin E mg
+Magnesium mg
+Antioxidants
+Selenium mcg
+Polyphenols
+Vitamin A mcg","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+Bronchitis,Respiratory,"Vitamin C mg
+Water Intake
+Antioxidants
+Vitamin D IU
+Zinc mg
+Omega3 g
+Magnesium mg
+Selenium mcg
+Vitamin A mcg","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+Sinusitis,Respiratory,"Vitamin C mg
+Zinc mg
+Water Intake
+Vitamin D IU
+Antioxidants
+Omega3 g
+Magnesium mg
+Vitamin A mcg
+Selenium mcg","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+Hypothyroidism,Endocrine,"Iodine
+Selenium mcg
+Zinc mg
+Iron mg
+Vitamin D IU
+Vitamin A mcg
+Copper mg
+Magnesium mg
+Protein g","Saturated Fat
+Trans Fat
+Sugar g"
+Hyperthyroidism,Endocrine,"Calcium mg
+Vitamin D IU
+Protein g
+Magnesium mg
+Vitamin B12 mcg
+Antioxidants
+Selenium mcg
+Omega3 g
+Iron mg","Iodine
+Sugar g
+Saturated Fat
+Trans Fat"
+PCOS,Endocrine,"Magnesium mg
+Chromium
+Omega3 g
+Vitamin D IU
+Fiber g
+Zinc mg
+Antioxidants
+Vitamin B6 mg
+Iron mg","Sugar g
+Refined Carbohydrates
+Saturated Fat
+Trans Fat"
+Urinary Tract Infection,Infectious,"Water Intake
+Vitamin C mg
+Zinc mg
+Antioxidants
+Vitamin A mcg
+Magnesium mg
+Potassium mg
+Selenium mcg","Sodium mg
+Sugar g
+Saturated Fat
+Trans Fat"
+Kidney Stones,Kidney,"Water Intake
+Magnesium mg
+Vitamin B6 mg
+Calcium mg
+Potassium mg
+Fiber g
+Vitamin C mg","Sodium mg
+Sugar g
+Saturated Fat"
+Chronic Kidney Disease,Kidney,"Omega3 g
+Vitamin C mg
+Vitamin B6 mg
+Iron mg
+Calcium mg
+Vitamin D IU
+Antioxidants
+Water Intake","Potassium mg
+Phosphorus mg
+Sodium mg
+Protein g"
+Acne,Dermatological,"Zinc mg
+Vitamin A mcg
+Omega3 g
+Antioxidants
+Vitamin E mg
+Selenium mcg
+Vitamin D IU
+Magnesium mg
+Water Intake","Sugar g
+Refined Carbohydrates
+Saturated Fat
+Trans Fat"
+Eczema,Dermatological,"Omega3 g
+Vitamin D IU
+Zinc mg
+Vitamin E mg
+Antioxidants
+Vitamin C mg
+Selenium mcg
+Magnesium mg","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+Psoriasis,Dermatological,"Omega3 g
+Vitamin D IU
+Zinc mg
+Antioxidants
+Vitamin A mcg
+Selenium mcg
+Vitamin E mg
+Vitamin B9 Folate mcg
+Polyphenols","Saturated Fat
+Trans Fat
+Sugar g
+Refined Carbohydrates"
+Depression,Mental Health,"Omega3 g
+Vitamin D IU
+Vitamin B12 mcg
+Vitamin B9 Folate mcg
+Magnesium mg
+Zinc mg
+Vitamin B6 mg
+Antioxidants","Sugar g
+Trans Fat
+Saturated Fat
+Refined Carbohydrates"
+Anxiety,Mental Health,"Magnesium mg
+Omega3 g
+Vitamin D IU
+Vitamin B6 mg
+Vitamin B12 mcg
+Zinc mg
+Antioxidants
+Calcium mg
+Carbohydrates g","Sugar g
+Trans Fat
+Saturated Fat
+Refined Carbohydrates"
+Insomnia,Mental Health,"Magnesium mg
+Vitamin B6 mg
+Calcium mg
+Vitamin D IU
+Omega3 g
+Potassium mg
+Antioxidants
+Carbohydrates g","Sugar g
+Trans Fat
+Saturated Fat"
+Post-Surgery Recovery,Recovery,"Protein g
+Vitamin C mg
+Zinc mg
+Iron mg
+Vitamin A mcg
+Vitamin D IU
+Omega3 g
+Magnesium mg
+Antioxidants","Saturated Fat
+Trans Fat
+Sodium mg
+Sugar g"
+Tuberculosis Recovery,Recovery,"Protein g
+Vitamin D IU
+Zinc mg
+Selenium mcg
+Vitamin A mcg
+Vitamin C mg
+Iron mg
+Vitamin B6 mg
+Antioxidants","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+COVID-19 Recovery,Infectious,"Vitamin D IU
+Vitamin C mg
+Zinc mg
+Selenium mcg
+Omega3 g
+Antioxidants
+Protein g
+Iron mg
+Magnesium mg","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+Coronary Artery Disease,Cardiovascular,"Omega3 g
+Fiber g
+Antioxidants
+Vitamin E mg
+Vitamin C mg
+Potassium mg
+Magnesium mg
+Polyphenols
+Soluble Fiber","Saturated Fat
+Trans Fat
+Cholesterol
+Sodium mg
+Sugar g"
+Heart Failure,Cardiovascular,"Omega3 g
+Potassium mg
+Magnesium mg
+Vitamin D IU
+Vitamin B1 mg
+Antioxidants
+Protein g
+Calcium mg
+Fiber g","Sodium mg
+Saturated Fat
+Trans Fat
+Sugar g"
+Metabolic Syndrome,Metabolic,"Fiber g
+Omega3 g
+Magnesium mg
+Chromium
+Vitamin D IU
+Antioxidants
+Potassium mg
+Soluble Fiber
+Protein g","Sugar g
+Saturated Fat
+Trans Fat
+Sodium mg
+Refined Carbohydrates"
+Elderly Nutrition,General,"Protein g
+Calcium mg
+Vitamin D IU
+Vitamin B12 mcg
+Iron mg
+Magnesium mg
+Omega3 g
+Antioxidants
+Water Intake","Sodium mg
+Saturated Fat
+Trans Fat
+Sugar g"
+Gout,Metabolic,"Water Intake
+Vitamin C mg
+Fiber g
+Potassium mg
+Antioxidants
+Omega3 g
+Magnesium mg
+Carbohydrates g
+Calcium mg","Saturated Fat
+Trans Fat
+Sugar g
+Refined Carbohydrates"
+Rheumatoid Arthritis,Autoimmune,"Omega3 g
+Vitamin D IU
+Antioxidants
+Vitamin C mg
+Vitamin E mg
+Selenium mcg
+Magnesium mg
+Calcium mg
+Polyphenols","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+Celiac Disease,Digestive,"Iron mg
+Calcium mg
+Vitamin D IU
+Vitamin B9 Folate mcg
+Vitamin B12 mcg
+Magnesium mg
+Zinc mg
+Antioxidants
+Fiber g","Saturated Fat
+Trans Fat
+Sugar g"
+Crohn's Disease,Digestive,"Omega3 g
+Vitamin D IU
+Zinc mg
+Iron mg
+Calcium mg
+Vitamin B12 mcg
+Antioxidants
+Magnesium mg
+Protein g","Saturated Fat
+Trans Fat
+Insoluble Fiber
+Sugar g"
+Cirrhosis,Liver,"Protein g
+Vitamin B1 mg
+Vitamin B6 mg
+Vitamin B9 Folate mcg
+Vitamin B12 mcg
+Zinc mg
+Magnesium mg
+Antioxidants
+Water Intake","Sodium mg
+Saturated Fat
+Trans Fat
+Sugar g"
+Pancreatitis,Digestive,"Protein g
+Antioxidants
+Vitamin D IU
+Omega3 g
+Selenium mcg
+Zinc mg
+Magnesium mg
+Vitamin C mg
+Water Intake","Saturated Fat
+Trans Fat
+Sugar g
+Refined Carbohydrates"
+Osteopenia,Bone,"Calcium mg
+Vitamin D IU
+Vitamin K mcg
+Magnesium mg
+Protein g
+Phosphorus mg
+Zinc mg
+Copper mg
+Omega3 g","Sodium mg
+Saturated Fat
+Sugar g
+Trans Fat"
+COPD,Respiratory,"Protein g
+Omega3 g
+Vitamin C mg
+Vitamin D IU
+Vitamin E mg
+Antioxidants
+Magnesium mg
+Calcium mg
+Selenium mcg","Saturated Fat
+Trans Fat
+Sugar g
+Refined Carbohydrates"
+Lupus,Autoimmune,"Omega3 g
+Vitamin D IU
+Antioxidants
+Calcium mg
+Vitamin E mg
+Selenium mcg
+Magnesium mg
+Vitamin C mg
+Polyphenols","Saturated Fat
+Trans Fat
+Sugar g
+Sodium mg"
+Chronic Fatigue Syndrome,General,"Vitamin B12 mcg
+Magnesium mg
+Omega3 g
+Iron mg
+Vitamin D IU
+Zinc mg
+Antioxidants
+Protein g
+Carbohydrates g","Sugar g
+Trans Fat
+Saturated Fat
+Refined Carbohydrates"
+Fibromyalgia,General,"Magnesium mg
+Vitamin D IU
+Omega3 g
+Antioxidants
+Vitamin B12 mcg
+Zinc mg
+Selenium mcg
+Vitamin C mg
+Protein g","Sugar g
+Trans Fat
+Saturated Fat
+Refined Carbohydrates"

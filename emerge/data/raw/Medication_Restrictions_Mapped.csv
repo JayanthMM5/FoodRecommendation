@@ -1,0 +1,74 @@
+Medication,Restricted_Nutrients
+Metformin,Alcohol;Vitamin B12 mcg
+Glipizide,Alcohol
+Glyburide,Alcohol
+Sitagliptin,
+Empagliflozin,
+Insulin,Alcohol
+Liraglutide,Alcohol
+Orlistat,Vitamin A mcg;Vitamin D IU;Vitamin E mg;Vitamin K mcg;Vitamin B12 mcg;Omega3 g
+Phentermine,Alcohol;Caffeine
+Atorvastatin,Grapefruit Compounds;Alcohol
+Rosuvastatin,Antacids;Alcohol
+Simvastatin,Grapefruit Compounds;Alcohol;Vitamin C mg
+Ezetimibe,
+Warfarin,Vitamin K mcg;Alcohol;Grapefruit Compounds
+Aspirin,Alcohol;Iron mg;Vitamin C mg
+Clopidogrel,Grapefruit Compounds;Alcohol
+Lisinopril,Potassium mg;Sodium mg;Alcohol
+Amlodipine,Grapefruit Compounds;Sodium mg
+Metoprolol,Alcohol;Calcium mg
+Atenolol,Calcium mg;Iron mg;Caffeine
+Hydrochlorothiazide,Calcium mg;Potassium mg;Magnesium mg;Sodium mg;Vitamin D IU
+Furosemide,Potassium mg;Magnesium mg;Calcium mg;Sodium mg;Vitamin B1 mg;Zinc mg
+Spironolactone,Potassium mg;Sodium mg;Licorice
+Digoxin,Potassium mg;Magnesium mg;Calcium mg;Fiber g;St Johns Wort
+Carvedilol,Alcohol;Grapefruit Compounds
+Levothyroxine,Calcium mg;Iron mg;Magnesium mg;Soy;Fiber g;Grapefruit Compounds
+Methimazole,
+Propylthiouracil,Iodine
+Methotrexate,Alcohol;Vitamin B9 Folate mcg;Vitamin B12 mcg;Caffeine
+Hydroxychloroquine,Alcohol;Caffeine
+Prednisolone,Calcium mg;Potassium mg;Sodium mg;Vitamin D IU;Alcohol
+Prednisone,Calcium mg;Potassium mg;Sodium mg;Vitamin D IU;Alcohol
+Omeprazole,Magnesium mg;Vitamin B12 mcg;Iron mg;Calcium mg
+Pantoprazole,Magnesium mg;Vitamin B12 mcg;Iron mg;Calcium mg
+Ranitidine,Alcohol;Vitamin B12 mcg
+Sucralfate,Calcium mg;Iron mg;Magnesium mg;Phosphorus mg;Vitamin A mcg;Vitamin D IU;Vitamin E mg;Vitamin K mcg
+Loperamide,Alcohol
+Lactulose,
+Mesalamine,Vitamin B9 Folate mcg
+Azathioprine,Alcohol;Vitamin B9 Folate mcg;Vitamin B12 mcg
+Rifampicin,Alcohol;Vitamin D IU;Vitamin K mcg;Vitamin B6 mg;Vitamin B12 mcg;Vitamin B9 Folate mcg
+Isoniazid,Alcohol;Vitamin B6 mg;Magnesium mg;Histamine Rich Foods;Tyramine Rich Foods
+Pyrazinamide,Alcohol
+Ethambutol,Zinc mg;Copper mg;Magnesium mg
+Allopurinol,Alcohol;Purine Rich Foods
+Colchicine,Alcohol;Grapefruit Compounds;Vitamin B12 mcg
+Calcium_Carbonate,Iron mg;Zinc mg;Magnesium mg;Fiber g;Oxalate Rich Foods
+Cholecalciferol,Calcium mg;Magnesium mg
+Ferrous_Sulfate,Calcium mg;Magnesium mg;Zinc mg;Tannins;Caffeine;Phytates
+Cyanocobalamin,Alcohol;Vitamin B9 Folate mcg
+Folic_Acid,Zinc mg;Alcohol
+Alendronate,Calcium mg;Iron mg;Magnesium mg;Antacids;Fiber g
+Cyclosporine,Potassium mg;Grapefruit Compounds;Magnesium mg;Alcohol
+Tacrolimus,Potassium mg;Grapefruit Compounds;Alcohol
+Sertraline,Alcohol;Tyramine Rich Foods;Tryptophan
+Escitalopram,Alcohol;Caffeine;Tyramine Rich Foods
+Alprazolam,Alcohol;Grapefruit Compounds;Caffeine
+Zolpidem,Alcohol;Caffeine;Grapefruit Compounds
+Amitriptyline,Alcohol;Tyramine Rich Foods;Caffeine
+Salbutamol,Caffeine;Alcohol
+Theophylline,Caffeine;Alcohol;High Protein Diet;Low Carbohydrate Diet
+Montelukast,Grapefruit Compounds;Alcohol
+Hydroxyzine,Alcohol;Caffeine
+Quinine,Grapefruit Compounds;Alcohol;Vitamin K mcg
+Chloroquine,Alcohol;Caffeine
+Artemether,Alcohol;Grapefruit Compounds
+Ciprofloxacin,Calcium mg;Iron mg;Magnesium mg;Zinc mg;Caffeine;Dairy
+Doxycycline,Calcium mg;Iron mg;Magnesium mg;Dairy;Antacids
+Azithromycin,Alcohol;Antacids
+Ursodeoxycholic_Acid,Aluminum Antacids;Cholestyramine
+Lactulose,High Fiber Diet
+Cholestyramine,Vitamin A mcg;Vitamin D IU;Vitamin E mg;Vitamin K mcg;Iron mg;Vitamin B9 Folate mcg;Vitamin B12 mcg;Calcium mg
+Metronidazole,Alcohol;Tyramine Rich Foods

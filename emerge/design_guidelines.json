@@ -1,0 +1,87 @@
+{
+  "theme_concept": "Organic & Earthy Medical Dashboard. Balances clinical authority with patient-centric warmth. Prioritizes scan-speed hierarchy, modular flat surfaces for data density, and clear operational workflows.",
+  "typography": {
+    "primary_font": "Manrope",
+    "body_font": "Figtree",
+    "instructions": "Use Manrope for all headings with tracking-tight. Use Figtree for body text for approachability. Do not use Inter or generic default fonts. Maintain maximum H1 size at text-4xl to text-5xl."
+  },
+  "colors": {
+    "background": "#F7F8F6",
+    "surface": "#FFFFFF",
+    "primary": "#3B5A40",
+    "primary_hover": "#2D4632",
+    "secondary": "#C07559",
+    "text_primary": "#1A1D1A",
+    "text_secondary": "#5C635D",
+    "border": "#E1E4E1",
+    "success": "#477853",
+    "warning": "#D49A4C",
+    "instructions": "Avoid pure black and pure white where possible (surface is white, but background is warm tinted grey #F7F8F6). Ensure text meets APCA/WCAG standards. Use primary #3B5A40 for main CTAs and secondary #C07559 for alerts/highlights."
+  },
+  "visual_enhancers": {
+    "surface_strategies": "Flat solid surfaces with subtle 1px border (#E1E4E1). Max 8px border-radius (rounded-lg). NEVER use heavy glassmorphism or muddy shadows in the clinical views to prevent visual refraction of data.",
+    "shadows": "Minimal to none by default. Use shadow-sm on hover for interactive cards.",
+    "textures": "Clean, flat, high-contrast structural layouts. No full-screen gradients."
+  },
+  "grids_and_layouts": {
+    "strategy": "High Density Grid (Bento pattern) for the Dashboard.",
+    "spacing": "Generous spacing within cards (p-6 or p-8) to avoid text collision. Tight gaps between cards (gap-4 or gap-6).",
+    "dashboard_layout": "Top-left: Critical KPIs (BMI, Status). Middle/Right: Meal tracking progress. Bottom: Daily Meal Recommendations.",
+    "alignment": "Optical alignment. Left-align dense data and paragraphs."
+  },
+  "components_guidelines": {
+    "buttons": "Pill-shaped or rounded-lg with crisp interaction animations. Use hover:bg-primary_hover and focus:ring-2 focus:ring-primary/50.",
+    "cards": "Cardless look or flat rounded-lg with 1px border-border. Use Shadcn Card but override shadow and radius.",
+    "forms": "Use Shadcn Input, Select, Form. Left-aligned labels. Generous vertical spacing between fields.",
+    "navigation": "Solid background header (bg-surface) with a bottom border. No transparent headers over scrolling content."
+  },
+  "motion": {
+    "interactions": "Micro-animations for feedback. Buttons scale down slightly on active (active:scale-95). Subtle transform (-translate-y-1) and shadow-sm on hover for meal cards.",
+    "transitions": "Use specific transition properties, e.g., transition-colors, transition-transform duration-200. NO transition-all."
+  },
+  "accessibility": {
+    "contrast": "Maintain 4.5:1 for body text. Explicitly define hover states (hover:bg-primary-hover hover:text-white).",
+    "testing_attributes": "All interactive elements MUST have data-testid attributes (e.g., data-testid='register-submit-button').",
+    "motion": "Respect prefers-reduced-motion."
+  },
+  "media": {
+    "image_urls": [
+      {
+        "url": "https://images.unsplash.com/photo-1662850886700-4ec19bd30d11?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwxfHxzbWlsaW5nJTIwZGl2ZXJzZSUyMHBhdGllbnQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3ODQ3MDc0NTh8MA&ixlib=rb-4.1.0&q=85",
+        "category": "patient_avatar",
+        "description": "Patient profile avatar for the dashboard header."
+      },
+      {
+        "url": "https://images.pexels.com/photos/4828100/pexels-photo-4828100.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "meal_recommendation",
+        "description": "Image for a daily healthy meal recommendation card (Poke bowl)."
+      },
+      {
+        "url": "https://images.pexels.com/photos/842545/pexels-photo-842545.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "meal_recommendation",
+        "description": "Image for a daily healthy meal recommendation card (Salad)."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1644704170910-a0cdf183649b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHw0fHxoZWFsdGh5JTIwZnJlc2glMjBtZWFsJTIwYm93bHxlbnwwfHx8fDE3ODQ3MDc0NTl8MA&ixlib=rb-4.1.0&q=85",
+        "category": "meal_recommendation",
+        "description": "Image for a daily healthy meal recommendation card (Holding bowl)."
+      },
+      {
+        "url": "https://images.pexels.com/photos/15319037/pexels-photo-15319037.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "knowledge_engine",
+        "description": "Image for the Knowledge Engine / Nutrition Profile banner."
+      }
+    ],
+    "icons_library": "lucide-react (default) or @phosphor-icons/react for dense data views."
+  },
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not center align the app container. No .App { text-align: center; }.",
+    "Do not use generic simplistic gradients or 'AI slop' aesthetics. Stick to the Organic Earthy palette.",
+    "Never use transparent backgrounds in headers or dropdowns.",
+    "Use Shadcn calendar for date pickers, dropdown-menu for selects.",
+    "Add 'data-testid' to all buttons, inputs, and key interactive elements.",
+    "Implement Sonner for toast notifications.",
+    "Ensure all components have distinct hover/focus/active states.",
+    "Create depth via structural hierarchy and borders, not muddy shadows."
+  ]
+}

@@ -1,0 +1,796 @@
+Disease,Category,Increase_Nutrients,Decrease_Nutrients
+Typhoid,Infectious,"Water Intake
+Protein
+Vitamin C
+Zinc
+Potassium
+Magnesium
+Vitamin B1
+Antioxidants
+Calcium","Saturated Fat
+Trans Fat
+Insoluble Fiber
+Added Sugars"
+High Fever,General,"Water Intake
+Vitamin C
+Zinc
+Potassium
+Magnesium
+Vitamin A
+Antioxidants
+Protein
+Vitamin B6","Saturated Fat
+Trans Fat
+Added Sugars
+Refined Carbohydrates"
+Diarrhea,Digestive,"Water Intake
+Sodium
+Potassium
+Zinc
+Magnesium
+Soluble Fiber
+Protein
+Calcium
+Vitamin B12","Insoluble Fiber
+Saturated Fat
+Added Sugars
+Trans Fat"
+Vomiting,Digestive,"Water Intake
+Potassium
+Sodium
+Magnesium
+Vitamin B6
+Zinc
+Protein
+Calcium
+Vitamin C","Saturated Fat
+Trans Fat
+Added Sugars
+Insoluble Fiber"
+Food Allergy,Allergy,"Vitamin C
+Omega 3 Fatty Acids
+Vitamin D
+Antioxidants
+Zinc
+Magnesium
+Selenium
+Polyphenols
+Vitamin E","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+Skin Allergy,Allergy,"Vitamin C
+Omega 3 Fatty Acids
+Vitamin E
+Zinc
+Antioxidants
+Vitamin D
+Selenium
+Magnesium
+Polyphenols","Saturated Fat
+Trans Fat
+Added Sugars
+Refined Carbohydrates"
+Common Cold,Infectious,"Vitamin C
+Zinc
+Vitamin D
+Antioxidants
+Water Intake
+Vitamin A
+Selenium
+Magnesium
+Protein","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+Influenza,Infectious,"Vitamin C
+Zinc
+Vitamin D
+Protein
+Water Intake
+Antioxidants
+Selenium
+Magnesium
+Potassium","Saturated Fat
+Trans Fat
+Added Sugars
+Refined Carbohydrates"
+Dengue Fever,Infectious,"Water Intake
+Vitamin C
+Iron
+Zinc
+Protein
+Vitamin A
+Antioxidants
+Vitamin B9 Folate
+Potassium","Saturated Fat
+Trans Fat
+Added Sugars"
+Malaria,Infectious,"Iron
+Vitamin C
+Protein
+Zinc
+Vitamin A
+Vitamin B9 Folate
+Antioxidants
+Water Intake
+Magnesium","Saturated Fat
+Trans Fat
+Added Sugars"
+Constipation,Digestive,"Insoluble Fiber
+Dietary Fiber
+Water Intake
+Magnesium
+Soluble Fiber
+Potassium
+Vitamin C
+Healthy Fats","Refined Carbohydrates
+Saturated Fat
+Trans Fat
+Added Sugars"
+Acidity,Digestive,"Dietary Fiber
+Magnesium
+Calcium
+Water Intake
+Vitamin C
+Antioxidants
+Protein
+Complex Carbohydrates","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+GERD,Digestive,"Dietary Fiber
+Protein
+Magnesium
+Vitamin B12
+Water Intake
+Antioxidants
+Vitamin C
+Calcium
+Complex Carbohydrates","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+Gastritis,Digestive,"Vitamin C
+Antioxidants
+Dietary Fiber
+Protein
+Vitamin A
+Zinc
+Omega 3 Fatty Acids
+Vitamin E
+Polyphenols","Saturated Fat
+Trans Fat
+Sodium
+Added Sugars"
+Indigestion,Digestive,"Dietary Fiber
+Water Intake
+Magnesium
+Vitamin B1
+Zinc
+Protein
+Potassium
+Antioxidants
+Soluble Fiber","Saturated Fat
+Trans Fat
+Added Sugars
+Refined Carbohydrates"
+IBS,Digestive,"Soluble Fiber
+Water Intake
+Magnesium
+Omega 3 Fatty Acids
+Vitamin D
+Zinc
+Vitamin B1
+Protein","Insoluble Fiber
+Saturated Fat
+Added Sugars
+Trans Fat"
+Peptic Ulcer,Digestive,"Vitamin C
+Zinc
+Vitamin A
+Antioxidants
+Dietary Fiber
+Vitamin E
+Polyphenols
+Protein","Saturated Fat
+Trans Fat
+Sodium
+Added Sugars"
+Jaundice,Liver,"Water Intake
+Vitamin C
+Antioxidants
+Vitamin B12
+Vitamin B9 Folate
+Protein
+Magnesium
+Potassium
+Vitamin K","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+Fatty Liver Disease,Liver,"Omega 3 Fatty Acids
+Dietary Fiber
+Antioxidants
+Vitamin E
+Vitamin C
+Protein
+Magnesium
+Polyphenols","Added Sugars
+Saturated Fat
+Trans Fat
+Refined Carbohydrates"
+Diabetes Type 2,Metabolic,"Dietary Fiber
+Soluble Fiber
+Protein
+Magnesium
+Chromium
+Omega 3 Fatty Acids
+Vitamin D
+Antioxidants
+Complex Carbohydrates","Added Sugars
+Refined Carbohydrates
+Glycemic Index
+Trans Fat
+Saturated Fat"
+Prediabetes,Metabolic,"Dietary Fiber
+Soluble Fiber
+Magnesium
+Chromium
+Vitamin D
+Omega 3 Fatty Acids
+Antioxidants
+Complex Carbohydrates
+Protein","Added Sugars
+Refined Carbohydrates
+Glycemic Load
+Trans Fat"
+Hypoglycemia,Metabolic,"Complex Carbohydrates
+Protein
+Dietary Fiber
+Magnesium
+Chromium
+Healthy Fats
+Vitamin B3
+Potassium
+Soluble Fiber","Added Sugars
+Refined Carbohydrates
+Glycemic Index
+Trans Fat"
+Hypertension,Cardiovascular,"Potassium
+Magnesium
+Calcium
+Dietary Fiber
+Omega 3 Fatty Acids
+Vitamin D
+Antioxidants
+Vitamin C
+Water Intake","Sodium
+Saturated Fat
+Trans Fat
+Added Sugars"
+High Cholesterol,Cardiovascular,"Soluble Fiber
+Omega 3 Fatty Acids
+Antioxidants
+Vitamin E
+Polyphenols
+Magnesium
+Vitamin C
+Dietary Fiber","Saturated Fat
+Trans Fat
+Cholesterol
+Refined Carbohydrates"
+Obesity,Metabolic,"Dietary Fiber
+Protein
+Water Intake
+Vitamin D
+Omega 3 Fatty Acids
+Magnesium
+Antioxidants
+Insoluble Fiber","Added Sugars
+Saturated Fat
+Trans Fat
+Refined Carbohydrates
+Cholesterol"
+Underweight,General,"Protein
+Healthy Fats
+Complex Carbohydrates
+Calcium
+Iron
+Zinc
+Vitamin D
+Omega 3 Fatty Acids
+Magnesium","Trans Fat
+Added Sugars
+Refined Carbohydrates"
+Iron Deficiency Anemia,Deficiency,"Iron
+Vitamin C
+Vitamin B12
+Vitamin B9 Folate
+Protein
+Copper
+Vitamin A
+Vitamin B6
+Zinc","Calcium
+Polyphenols
+Saturated Fat"
+Vitamin D Deficiency,Deficiency,"Vitamin D
+Calcium
+Magnesium
+Phosphorus
+Vitamin K
+Omega 3 Fatty Acids
+Zinc
+Protein
+Healthy Fats","Added Sugars
+Saturated Fat
+Trans Fat"
+Vitamin B12 Deficiency,Deficiency,"Vitamin B12
+Protein
+Iron
+Vitamin B9 Folate
+Vitamin B6
+Zinc
+Calcium
+Vitamin C
+Omega 3 Fatty Acids","Added Sugars
+Refined Carbohydrates
+Trans Fat"
+Calcium Deficiency,Deficiency,"Calcium
+Vitamin D
+Magnesium
+Vitamin K
+Phosphorus
+Protein
+Zinc
+Vitamin C
+Omega 3 Fatty Acids","Sodium
+Saturated Fat
+Trans Fat
+Added Sugars"
+Osteoporosis,Bone,"Calcium
+Vitamin D
+Vitamin K
+Magnesium
+Phosphorus
+Protein
+Copper
+Zinc
+Manganese","Sodium
+Saturated Fat
+Added Sugars
+Trans Fat"
+Joint Pain,General,"Omega 3 Fatty Acids
+Vitamin D
+Calcium
+Antioxidants
+Vitamin C
+Magnesium
+Selenium
+Vitamin E
+Zinc","Saturated Fat
+Trans Fat
+Added Sugars
+Refined Carbohydrates"
+Muscle Cramps,General,"Magnesium
+Potassium
+Calcium
+Sodium
+Vitamin B6
+Water Intake
+Vitamin D
+Protein
+Omega 3 Fatty Acids","Saturated Fat
+Trans Fat
+Added Sugars
+Refined Carbohydrates"
+Headache,General,"Water Intake
+Magnesium
+Vitamin B2
+Omega 3 Fatty Acids
+Potassium
+Vitamin B6
+Antioxidants
+Calcium
+Vitamin D","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+Migraine,Neurological,"Magnesium
+Vitamin B2
+Omega 3 Fatty Acids
+Vitamin D
+Potassium
+Antioxidants
+Water Intake
+Vitamin B6","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+Asthma,Respiratory,"Omega 3 Fatty Acids
+Vitamin C
+Vitamin D
+Vitamin E
+Magnesium
+Antioxidants
+Selenium
+Polyphenols
+Vitamin A","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+Bronchitis,Respiratory,"Vitamin C
+Water Intake
+Antioxidants
+Vitamin D
+Zinc
+Omega 3 Fatty Acids
+Magnesium
+Selenium
+Vitamin A","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+Sinusitis,Respiratory,"Vitamin C
+Zinc
+Water Intake
+Vitamin D
+Antioxidants
+Omega 3 Fatty Acids
+Magnesium
+Vitamin A
+Selenium","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+Hypothyroidism,Endocrine,"Iodine
+Selenium
+Zinc
+Iron
+Vitamin D
+Vitamin A
+Copper
+Magnesium
+Protein","Saturated Fat
+Trans Fat
+Added Sugars"
+Hyperthyroidism,Endocrine,"Calcium
+Vitamin D
+Protein
+Magnesium
+Vitamin B12
+Antioxidants
+Selenium
+Omega 3 Fatty Acids
+Iron","Iodine
+Added Sugars
+Saturated Fat
+Trans Fat"
+PCOS,Endocrine,"Magnesium
+Chromium
+Omega 3 Fatty Acids
+Vitamin D
+Dietary Fiber
+Zinc
+Antioxidants
+Vitamin B6
+Iron","Added Sugars
+Refined Carbohydrates
+Saturated Fat
+Trans Fat"
+Urinary Tract Infection,Infectious,"Water Intake
+Vitamin C
+Zinc
+Antioxidants
+Vitamin A
+Magnesium
+Potassium
+Selenium","Sodium
+Added Sugars
+Saturated Fat
+Trans Fat"
+Kidney Stones,Kidney,"Water Intake
+Magnesium
+Vitamin B6
+Calcium
+Potassium
+Dietary Fiber
+Vitamin C","Sodium
+Added Sugars
+Saturated Fat"
+Chronic Kidney Disease,Kidney,"Omega 3 Fatty Acids
+Vitamin C
+Vitamin B6
+Iron
+Calcium
+Vitamin D
+Antioxidants
+Water Intake","Potassium
+Phosphorus
+Sodium
+Protein"
+Acne,Dermatological,"Zinc
+Vitamin A
+Omega 3 Fatty Acids
+Antioxidants
+Vitamin E
+Selenium
+Vitamin D
+Magnesium
+Water Intake","Added Sugars
+Refined Carbohydrates
+Saturated Fat
+Trans Fat"
+Eczema,Dermatological,"Omega 3 Fatty Acids
+Vitamin D
+Zinc
+Vitamin E
+Antioxidants
+Vitamin C
+Selenium
+Magnesium","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+Psoriasis,Dermatological,"Omega 3 Fatty Acids
+Vitamin D
+Zinc
+Antioxidants
+Vitamin A
+Selenium
+Vitamin E
+Vitamin B9 Folate
+Polyphenols","Saturated Fat
+Trans Fat
+Added Sugars
+Refined Carbohydrates"
+Depression,Mental Health,"Omega 3 Fatty Acids
+Vitamin D
+Vitamin B12
+Vitamin B9 Folate
+Magnesium
+Zinc
+Vitamin B6
+Antioxidants","Added Sugars
+Trans Fat
+Saturated Fat
+Refined Carbohydrates"
+Anxiety,Mental Health,"Magnesium
+Omega 3 Fatty Acids
+Vitamin D
+Vitamin B6
+Vitamin B12
+Zinc
+Antioxidants
+Calcium
+Complex Carbohydrates","Added Sugars
+Trans Fat
+Saturated Fat
+Refined Carbohydrates"
+Insomnia,Mental Health,"Magnesium
+Vitamin B6
+Calcium
+Vitamin D
+Omega 3 Fatty Acids
+Potassium
+Antioxidants
+Complex Carbohydrates","Added Sugars
+Trans Fat
+Saturated Fat"
+Post-Surgery Recovery,Recovery,"Protein
+Vitamin C
+Zinc
+Iron
+Vitamin A
+Vitamin D
+Omega 3 Fatty Acids
+Magnesium
+Antioxidants","Saturated Fat
+Trans Fat
+Sodium
+Added Sugars"
+Tuberculosis Recovery,Recovery,"Protein
+Vitamin D
+Zinc
+Selenium
+Vitamin A
+Vitamin C
+Iron
+Vitamin B6
+Antioxidants","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+COVID-19 Recovery,Infectious,"Vitamin D
+Vitamin C
+Zinc
+Selenium
+Omega 3 Fatty Acids
+Antioxidants
+Protein
+Iron
+Magnesium","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+Coronary Artery Disease,Cardiovascular,"Omega 3 Fatty Acids
+Dietary Fiber
+Antioxidants
+Vitamin E
+Vitamin C
+Potassium
+Magnesium
+Polyphenols
+Soluble Fiber","Saturated Fat
+Trans Fat
+Cholesterol
+Sodium
+Added Sugars"
+Heart Failure,Cardiovascular,"Omega 3 Fatty Acids
+Potassium
+Magnesium
+Vitamin D
+Vitamin B1
+Antioxidants
+Protein
+Calcium
+Dietary Fiber","Sodium
+Saturated Fat
+Trans Fat
+Added Sugars"
+Metabolic Syndrome,Metabolic,"Dietary Fiber
+Omega 3 Fatty Acids
+Magnesium
+Chromium
+Vitamin D
+Antioxidants
+Potassium
+Soluble Fiber
+Protein","Added Sugars
+Saturated Fat
+Trans Fat
+Sodium
+Refined Carbohydrates"
+Elderly Nutrition,General,"Protein
+Calcium
+Vitamin D
+Vitamin B12
+Iron
+Magnesium
+Omega 3 Fatty Acids
+Antioxidants
+Water Intake","Sodium
+Saturated Fat
+Trans Fat
+Added Sugars"
+Gout,Metabolic,"Water Intake
+Vitamin C
+Dietary Fiber
+Potassium
+Antioxidants
+Omega 3 Fatty Acids
+Magnesium
+Complex Carbohydrates
+Calcium","Saturated Fat
+Trans Fat
+Added Sugars
+Refined Carbohydrates"
+Rheumatoid Arthritis,Autoimmune,"Omega 3 Fatty Acids
+Vitamin D
+Antioxidants
+Vitamin C
+Vitamin E
+Selenium
+Magnesium
+Calcium
+Polyphenols","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+Celiac Disease,Digestive,"Iron
+Calcium
+Vitamin D
+Vitamin B9 Folate
+Vitamin B12
+Magnesium
+Zinc
+Antioxidants
+Dietary Fiber","Saturated Fat
+Trans Fat
+Added Sugars"
+Crohn's Disease,Digestive,"Omega 3 Fatty Acids
+Vitamin D
+Zinc
+Iron
+Calcium
+Vitamin B12
+Antioxidants
+Magnesium
+Protein","Saturated Fat
+Trans Fat
+Insoluble Fiber
+Added Sugars"
+Cirrhosis,Liver,"Protein
+Vitamin B1
+Vitamin B6
+Vitamin B9 Folate
+Vitamin B12
+Zinc
+Magnesium
+Antioxidants
+Water Intake","Sodium
+Saturated Fat
+Trans Fat
+Added Sugars"
+Pancreatitis,Digestive,"Protein
+Antioxidants
+Vitamin D
+Omega 3 Fatty Acids
+Selenium
+Zinc
+Magnesium
+Vitamin C
+Water Intake","Saturated Fat
+Trans Fat
+Added Sugars
+Refined Carbohydrates"
+Osteopenia,Bone,"Calcium
+Vitamin D
+Vitamin K
+Magnesium
+Protein
+Phosphorus
+Zinc
+Copper
+Omega 3 Fatty Acids","Sodium
+Saturated Fat
+Added Sugars
+Trans Fat"
+COPD,Respiratory,"Protein
+Omega 3 Fatty Acids
+Vitamin C
+Vitamin D
+Vitamin E
+Antioxidants
+Magnesium
+Calcium
+Selenium","Saturated Fat
+Trans Fat
+Added Sugars
+Refined Carbohydrates"
+Lupus,Autoimmune,"Omega 3 Fatty Acids
+Vitamin D
+Antioxidants
+Calcium
+Vitamin E
+Selenium
+Magnesium
+Vitamin C
+Polyphenols","Saturated Fat
+Trans Fat
+Added Sugars
+Sodium"
+Chronic Fatigue Syndrome,General,"Vitamin B12
+Magnesium
+Omega 3 Fatty Acids
+Iron
+Vitamin D
+Zinc
+Antioxidants
+Protein
+Complex Carbohydrates","Added Sugars
+Trans Fat
+Saturated Fat
+Refined Carbohydrates"
+Fibromyalgia,General,"Magnesium
+Vitamin D
+Omega 3 Fatty Acids
+Antioxidants
+Vitamin B12
+Zinc
+Selenium
+Vitamin C
+Protein","Added Sugars
+Trans Fat
+Saturated Fat
+Refined Carbohydrates"
